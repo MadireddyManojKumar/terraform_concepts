@@ -12,7 +12,7 @@ variable "instance_type" {
 
 
 variable "project_name" {
-    default = "Roboshop"
+    default = "roboshop"
   
 }
 
@@ -20,9 +20,7 @@ variable "domain_name" {
     default = "manojkumar.blog"
 }
 
-# variable "instances" {
-#     default = ["mongodb", "mysql", "rabbitmq", "redis"]
-# }
+
 
 variable "hosted_zone_id" {
   default = "Z01055423405K8ZU51PTN"
