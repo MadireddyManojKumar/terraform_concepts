@@ -18,14 +18,14 @@ output "internet_gateway_id" {
     value = slice(module.vpc.azs_names, 0, 2)
 } */
 
-output "azs_names_public" {
-    value = module.vpc.azs_names_public
+output "subnet_ids_public" {
+    value = module.vpc.subnet_ids_public
 }
 
-output "azs_names_private" {
-    value = module.vpc.azs_names_private
+output "subnet_ids_private" {
+    value = module.vpc.subnet_ids_private
 }
 
-output "azs_names_database" {
-    value = module.vpc.azs_names_database
+output "subnet_ids_database" {
+    value = module.vpc.subnet_ids_database
 }
