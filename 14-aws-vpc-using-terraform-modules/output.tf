@@ -25,14 +25,14 @@ output "internet_gateway_id" {
     value = data.aws_availability_zones.available.names
 } */
 
-output "azs_names_public" {
-    value= aws_subnet.public[*].availability_zone
+output "subnet_ids_public" {
+    value= aws_subnet.public[*].id
 }
 
-output "azs_names_private" {
-    value= aws_subnet.private[*].availability_zone
+output "subnet_ids_private" {
+    value= aws_subnet.private[*].id 
 }
 
-output "azs_names_database" {
-    value= aws_subnet.database[*].availability_zone
+output "subnet_ids_database" {
+    value= aws_subnet.database[*].id
 }
